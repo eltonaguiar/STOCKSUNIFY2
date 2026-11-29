@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-25",
+  "totalPicks": 8,
+  "avgReturn": null,
+  "picks": [
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.7165095614652326,
+        "totalReturn": 17.052604564647247,
+        "martinRatio": 9.928681008389509
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-COST-1795641063524",
+      "exitPrice": 1097.81,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.461Z"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.3186766911187915,
+        "totalReturn": 20.01500351191024,
+        "martinRatio": 8.628359110793541
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-LLY-1795641063524",
+      "exitPrice": 1392.38,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.507Z"
+    },
+    {
+      "symbol": "PG",
+      "name": "The Procter & Gamble Company",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.6682101905781164,
+        "totalReturn": 17.329315033948323,
+        "martinRatio": 10.381745289936473
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-PG-1795641063524",
+      "exitPrice": 172.86,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.581Z"
+    },
+    {
+      "symbol": "GME",
+      "name": "GameStop Corp.",
+      "score": 92,
+      "rating": "STRONG BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 7.086024186950578,
+        "totalReturn": 42.092783213883564,
+        "martinRatio": 5.93941576937038
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-GME-1795641063524",
+      "exitPrice": 26.34,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.634Z"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "score": 76,
+      "rating": "BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.6171420998186952,
+        "totalReturn": 9.422701055540468,
+        "martinRatio": 5.823160436031073
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-AAPL-1795641063524",
+      "exitPrice": 358.54,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.706Z"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "score": 70,
+      "rating": "BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 3.0608253579970546,
+        "totalReturn": 12.202697370060559,
+        "martinRatio": 3.985432199190865
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-V-1795641063524",
+      "exitPrice": 429.56,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.750Z"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "score": 69,
+      "rating": "BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 3.2883057323026885,
+        "totalReturn": 12.269184812173732,
+        "martinRatio": 3.7300226280834807
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-MA-1795641063524",
+      "exitPrice": 666.96,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.799Z"
+    },
+    {
+      "symbol": "AMC",
+      "name": "AMC Entertainment Holdings, Inc.",
+      "score": 60,
+      "rating": "BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 9.674499917189083,
+        "totalReturn": 21.401510327452556,
+        "martinRatio": 2.2119281185080206
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-AMC-1795641063524",
+      "exitPrice": 3.14,
+      "realizedReturn": null,
+      "verifiedAt": "2026-11-29T23:02:50.877Z"
+    }
+  ]
+}

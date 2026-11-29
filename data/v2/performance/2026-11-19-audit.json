@@ -18,9 +18,9 @@
       },
       "v2_hash": "vam-v2.0.0-beta",
       "audit_id": "v2-PG-1795122614084",
-      "exitPrice": 169.37,
+      "exitPrice": 172.86,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.077Z"
+      "verifiedAt": "2026-11-29T23:02:51.783Z"
     },
     {
       "symbol": "GME",
@@ -37,9 +37,9 @@
       },
       "v2_hash": "vam-v2.0.0-beta",
       "audit_id": "v2-GME-1795122614084",
-      "exitPrice": 26.66,
+      "exitPrice": 26.34,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.162Z"
+      "verifiedAt": "2026-11-29T23:02:51.858Z"
     },
     {
       "symbol": "COST",
@@ -56,9 +56,9 @@
       },
       "v2_hash": "vam-v2.0.0-beta",
       "audit_id": "v2-COST-1795122614084",
-      "exitPrice": 1102.15,
+      "exitPrice": 1097.81,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.250Z"
+      "verifiedAt": "2026-11-29T23:02:51.902Z"
     },
     {
       "symbol": "LLY",
@@ -75,9 +75,9 @@
       },
       "v2_hash": "vam-v2.0.0-beta",
       "audit_id": "v2-LLY-1795122614084",
-      "exitPrice": 1347.11,
+      "exitPrice": 1392.38,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.339Z"
+      "verifiedAt": "2026-11-29T23:02:51.945Z"
     },
     {
       "symbol": "AAPL",
@@ -94,9 +94,9 @@
       },
       "v2_hash": "vam-v2.0.0-beta",
       "audit_id": "v2-AAPL-1795122614084",
-      "exitPrice": 342.56,
+      "exitPrice": 358.54,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.489Z"
+      "verifiedAt": "2026-11-29T23:02:51.997Z"
     },
     {
       "symbol": "COST",
@@ -112,9 +112,9 @@
       },
       "v2_hash": "at-v2.0.0-beta",
       "audit_id": "v2-COST-1795122614084",
-      "exitPrice": 1102.15,
+      "exitPrice": 1097.81,
       "realizedReturn": null,
-      "verifiedAt": "2026-11-22T23:02:43.577Z"
+      "verifiedAt": "2026-11-29T23:02:52.043Z"
     }
   ]
 }
