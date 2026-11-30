@@ -1,11 +1,11 @@
 {
   "version": "2.0.0",
-  "date": "2026-11-27",
-  "timestamp": "2026-11-27T21:10:11.734Z",
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T21:10:54.390Z",
   "regime": {
     "symbol": "SPY",
-    "price": 728.32,
-    "sma200": 733.3424993896484,
+    "price": 731.67,
+    "sma200": 733.594499206543,
     "status": "BEARISH"
   },
   "metadata": {
@@ -27,12 +27,12 @@
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 1.5901857127608348,
-        "totalReturn": 18.62958384483967,
-        "martinRatio": 11.707988385916217
+        "ulcerIndex": 1.390025117398914,
+        "totalReturn": 17.90792271981628,
+        "martinRatio": 12.873903206940225
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-COST-1795813811734"
+      "audit_id": "v2-COST-1796073054390"
     },
     {
       "symbol": "LLY",
@@ -43,12 +43,12 @@
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 2.3574032788759176,
-        "totalReturn": 20.074166032682136,
-        "martinRatio": 8.511761416075565
+        "ulcerIndex": 2.2963402112986717,
+        "totalReturn": 21.288370725173237,
+        "martinRatio": 9.266529450219764
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-LLY-1795813811734"
+      "audit_id": "v2-LLY-1796073054390"
     },
     {
       "symbol": "PG",
@@ -59,92 +59,92 @@
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 1.614914212690716,
-        "totalReturn": 17.655868604916492,
-        "martinRatio": 10.926241298117603
+        "ulcerIndex": 1.5898371970417402,
+        "totalReturn": 18.07566041880186,
+        "martinRatio": 11.362357161634558
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-PG-1795813811734"
-    },
-    {
-      "symbol": "GME",
-      "name": "GameStop Corp.",
-      "score": 85,
-      "rating": "STRONG BUY",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "timeframe": "1m",
-      "risk": "Low",
-      "metrics": {
-        "ulcerIndex": 7.127702882684513,
-        "totalReturn": 36.973482199765165,
-        "martinRatio": 5.186565186995388
-      },
-      "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-GME-1795813811734"
+      "audit_id": "v2-PG-1796073054390"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "score": 75,
+      "score": 83,
       "rating": "BUY",
       "algorithm": "Volatility-Adjusted Momentum (V2)",
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 1.6171420998186952,
-        "totalReturn": 9.241037547473061,
-        "martinRatio": 5.710893714778495
+        "ulcerIndex": 1.4531870652211019,
+        "totalReturn": 10.63537164405118,
+        "martinRatio": 7.313620027581614
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-AAPL-1795813811734"
+      "audit_id": "v2-AAPL-1796073054390"
+    },
+    {
+      "symbol": "GME",
+      "name": "GameStop Corp.",
+      "score": 81,
+      "rating": "BUY",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 7.215794055249814,
+        "totalReturn": 33.402923818145645,
+        "martinRatio": 4.6284989653885
+      },
+      "v2_hash": "vam-v2.0.0-beta",
+      "audit_id": "v2-GME-1796073054390"
     },
     {
       "symbol": "MA",
       "name": "Mastercard Incorporated",
-      "score": 74,
+      "score": 80,
       "rating": "BUY",
       "algorithm": "Volatility-Adjusted Momentum (V2)",
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 3.1107858414363507,
-        "totalReturn": 13.872048450476562,
-        "martinRatio": 4.457905896272555
+        "ulcerIndex": 2.6875010061827775,
+        "totalReturn": 14.823634738729908,
+        "martinRatio": 5.513717385502114
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-MA-1795813811734"
+      "audit_id": "v2-MA-1796073054390"
     },
     {
       "symbol": "V",
       "name": "Visa Inc.",
-      "score": 73,
+      "score": 78,
       "rating": "BUY",
       "algorithm": "Volatility-Adjusted Momentum (V2)",
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 3.068474215649154,
-        "totalReturn": 13.415181518151817,
-        "martinRatio": 4.370514484127922
+        "ulcerIndex": 2.812402770861408,
+        "totalReturn": 14.402642605620331,
+        "martinRatio": 5.119296374763478
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-V-1795813811734"
+      "audit_id": "v2-V-1796073054390"
     },
     {
-      "symbol": "AMC",
-      "name": "AMC Entertainment Holdings, Inc.",
-      "score": 62,
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "score": 68,
       "rating": "BUY",
       "algorithm": "Volatility-Adjusted Momentum (V2)",
       "timeframe": "1m",
       "risk": "Low",
       "metrics": {
-        "ulcerIndex": 9.759976473376938,
-        "totalReturn": 23.622049100711394,
-        "martinRatio": 2.4200497937005108
+        "ulcerIndex": 4.941291048391413,
+        "totalReturn": 16.846479803952484,
+        "martinRatio": 3.4086377429017607
       },
       "v2_hash": "vam-v2.0.0-beta",
-      "audit_id": "v2-AMC-1795813811734"
+      "audit_id": "v2-TSLA-1796073054390"
     }
   ]
 }
