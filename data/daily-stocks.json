@@ -1,167 +1,141 @@
 {
-  "lastUpdated": "2026-12-02T21:15:00.231Z",
-  "totalPicks": 12,
+  "lastUpdated": "2026-12-03T21:12:28.917Z",
+  "totalPicks": 13,
   "stocks": [
-    {
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "price": 1090.29,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "STRONG BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 100,
-      "risk": "Low",
-      "stopLoss": 1035.78,
-      "indicators": {
-        "ulcerIndex": 1.4446415310800298,
-        "totalReturn": 20.794375082075582,
-        "martinRatio": 14.384184899931753
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 1090.29,
-      "simulatedEntryPrice": 1095.7414,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "e9d3f856b638b57301009f72334dd063bb74bdbb2d2b5d211fb72f6961e7ace6"
-    },
-    {
-      "symbol": "LLY",
-      "name": "Eli Lilly and Company",
-      "price": 1411.88,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "STRONG BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 100,
-      "risk": "Low",
-      "stopLoss": 1341.29,
-      "indicators": {
-        "ulcerIndex": 2.2954539882716984,
-        "totalReturn": 25.58863993898494,
-        "martinRatio": 11.142674780191369
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 1411.88,
-      "simulatedEntryPrice": 1418.9394,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "a056688edc68aaf769bf1b2deef5a7e60a29a9c8a1f96edc1fc6764f8bfc8ddb"
-    },
-    {
-      "symbol": "PG",
-      "name": "The Procter & Gamble Company",
-      "price": 174.38,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "STRONG BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 100,
-      "risk": "Low",
-      "stopLoss": 165.66,
-      "indicators": {
-        "ulcerIndex": 1.520726070390203,
-        "totalReturn": 22.251823293722595,
-        "martinRatio": 14.622752232940817
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 174.38,
-      "simulatedEntryPrice": 175.2519,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "519796b947c92ea128795e667e35e7926fda45ef1eaf38f428e173a2ae92ae36"
-    },
-    {
-      "symbol": "MA",
-      "name": "Mastercard Incorporated",
-      "price": 673.17,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "STRONG BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 94,
-      "risk": "Low",
-      "stopLoss": 639.51,
-      "indicators": {
-        "ulcerIndex": 2.437342067959711,
-        "totalReturn": 18.62026431718061,
-        "martinRatio": 7.636444681759178
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 673.17,
-      "simulatedEntryPrice": 676.5358,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "340f91828fe6bdffbe995614834ee144f11ba53206f8e2f86624da662e4928a1"
-    },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 476.54,
+      "price": 467.11,
       "change": 0,
       "changePercent": 0,
       "rating": "STRONG BUY",
       "timeframe": "7d",
       "algorithm": "Regime-Aware Reversion (V2)",
-      "score": 92,
+      "score": 100,
       "risk": "Medium",
-      "stopLoss": 452.71,
+      "stopLoss": 443.75,
       "indicators": {
-        "rsi": 23.89653980982014,
-        "sma200": 446.52349899291994,
+        "rsi": 19.941958597001232,
+        "sma200": 446.86104888916014,
         "regime": "Bullish"
       },
       "allAlgorithms": [
         "Regime-Aware Reversion (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 476.54,
-      "simulatedEntryPrice": 478.9227,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "b19e665b97507c3aa8d448a19edd8ac799e17854e23d89539cc4921e58d71bab"
+      "entryPrice": 467.11,
+      "simulatedEntryPrice": 469.4455,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "f5290cf565b315c6ba720f7874197467e2ad0c5004e2babc6c5822393d48c860"
     },
     {
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "price": 433.115,
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "price": 1095.26,
       "change": 0,
       "changePercent": 0,
       "rating": "STRONG BUY",
       "timeframe": "1m",
       "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 87,
+      "score": 100,
       "risk": "Low",
-      "stopLoss": 411.46,
+      "stopLoss": 1040.5,
       "indicators": {
-        "ulcerIndex": 2.7973133505898926,
-        "totalReturn": 17.889703783717692,
-        "martinRatio": 6.393030923411952
+        "ulcerIndex": 1.4604333844330293,
+        "totalReturn": 21.374586545968054,
+        "martinRatio": 14.625768628010668
       },
       "allAlgorithms": [
         "Volatility-Adjusted Momentum (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 433.115,
-      "simulatedEntryPrice": 435.2806,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "7afe0f4aeda9bb3ea49c843c255285f8ea31ea77e3147c7f6c21d20d7b96b611"
+      "entryPrice": 1095.26,
+      "simulatedEntryPrice": 1100.7363,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "1c156765dac246b9b87b8ab7369cfe203c176ab9ca78cbcded105b49d8927549"
     },
     {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "price": 350.95,
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "price": 1390.825,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "STRONG BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 100,
+      "risk": "Low",
+      "stopLoss": 1321.28,
+      "indicators": {
+        "ulcerIndex": 2.3441868314184786,
+        "totalReturn": 23.849065004452363,
+        "martinRatio": 10.169366757883138
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 1390.825,
+      "simulatedEntryPrice": 1397.7791,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "e6efa5c171ad02a9c27f2725f8301de144c336b6a512063d785af94bbf762466"
+    },
+    {
+      "symbol": "PG",
+      "name": "The Procter & Gamble Company",
+      "price": 175.14,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "STRONG BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 100,
+      "risk": "Low",
+      "stopLoss": 166.38,
+      "indicators": {
+        "ulcerIndex": 1.520726070390203,
+        "totalReturn": 22.50122298707682,
+        "martinRatio": 14.786644866580374
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 175.14,
+      "simulatedEntryPrice": 176.0157,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "d4ca1bb021b261a0b4b82f28a34609d6c7423e9df0796df16ef4d941ebef7fd7"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "price": 666.77,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "STRONG BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 92,
+      "risk": "Low",
+      "stopLoss": 633.43,
+      "indicators": {
+        "ulcerIndex": 2.439516691140292,
+        "totalReturn": 17.935158526018828,
+        "martinRatio": 7.348918608558631
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 666.77,
+      "simulatedEntryPrice": 670.1038,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "675278cea55726a17108f9bc92d608fb7739502ea98505c53cf8e9e5f5695d6d"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "price": 430.14,
       "change": 0,
       "changePercent": 0,
       "rating": "STRONG BUY",
@@ -169,129 +143,155 @@
       "algorithm": "Volatility-Adjusted Momentum (V2)",
       "score": 85,
       "risk": "Low",
-      "stopLoss": 333.4,
+      "stopLoss": 408.63,
       "indicators": {
-        "ulcerIndex": 1.4827987761332975,
-        "totalReturn": 11.292574388170163,
-        "martinRatio": 7.610583436116604
+        "ulcerIndex": 2.8037665186138385,
+        "totalReturn": 17.137335587073828,
+        "martinRatio": 6.1100756420692655
       },
       "allAlgorithms": [
         "Volatility-Adjusted Momentum (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 350.95,
-      "simulatedEntryPrice": 352.7047,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "1248649c2b2bf5d9a2338da77c883bc934a1bd92e94fecf11e4e54a504ea2568"
-    },
-    {
-      "symbol": "GME",
-      "name": "GameStop Corp.",
-      "price": 25.69,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 75,
-      "risk": "Low",
-      "stopLoss": 24.41,
-      "indicators": {
-        "ulcerIndex": 7.37627744206414,
-        "totalReturn": 29.16038606501979,
-        "martinRatio": 3.9527300273067674
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 25.69,
-      "simulatedEntryPrice": 25.8184,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "1a2989f3576f426018f22298ff3709a851edca4cd969164e10f9a242e8382bee"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "price": 424.59,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "1m",
-      "algorithm": "Volatility-Adjusted Momentum (V2)",
-      "score": 66,
-      "risk": "Low",
-      "stopLoss": 403.36,
-      "indicators": {
-        "ulcerIndex": 4.937627078959851,
-        "totalReturn": 15.43731894681871,
-        "martinRatio": 3.125832078430599
-      },
-      "allAlgorithms": [
-        "Volatility-Adjusted Momentum (V2)"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 424.59,
-      "simulatedEntryPrice": 426.7129,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "6c8c6e4ac887d01dee9305d926bd7e0c6d36b0f7b6425e07e10326dd13631e86"
+      "entryPrice": 430.14,
+      "simulatedEntryPrice": 432.2907,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "4f3f578e0ff9ed96082d23332c45aede0484666332a90bcfc575dbc3338e7e7c"
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "price": 267.54,
+      "price": 264.3,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
       "timeframe": "7d",
       "algorithm": "Regime-Aware Reversion (V2)",
-      "score": 66,
+      "score": 79,
       "risk": "Medium",
-      "stopLoss": 254.16,
+      "stopLoss": 251.09,
       "indicators": {
-        "rsi": 37.03405817954639,
-        "sma200": 251.88300018310548,
+        "rsi": 30.67954040816477,
+        "sma200": 251.97950004577638,
         "regime": "Bullish"
       },
       "allAlgorithms": [
         "Regime-Aware Reversion (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 267.54,
-      "simulatedEntryPrice": 268.8777,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "42bd430fdf55c36715cc834a95eab4c8a69502467b79adcbf9a0cd64d72733a1"
+      "entryPrice": 264.3,
+      "simulatedEntryPrice": 265.6215,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "06e9107af968c58b0951eff96cb6666f534320711c886849f55fcea4714048fa"
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "price": 161.36,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "7d",
+      "algorithm": "Regime-Aware Reversion (V2)",
+      "score": 73,
+      "risk": "Medium",
+      "stopLoss": 153.29,
+      "indicators": {
+        "rsi": 33.46428543602855,
+        "sma200": 157.23664993286133,
+        "regime": "Bullish"
+      },
+      "allAlgorithms": [
+        "Regime-Aware Reversion (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 161.36,
+      "simulatedEntryPrice": 162.1668,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "9951f143eb0b82f8c4b11de9df12b7f7b18b0abf6bce64c9c7ae67fb31d0d856"
+    },
+    {
+      "symbol": "GME",
+      "name": "GameStop Corp.",
+      "price": 25.43,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 69,
+      "risk": "Low",
+      "stopLoss": 24.16,
+      "indicators": {
+        "ulcerIndex": 7.472180114831975,
+        "totalReturn": 24.718002752419217,
+        "martinRatio": 3.307561489567413
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 25.43,
+      "simulatedEntryPrice": 25.5571,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "4684b26e57907f6139914d639605f1519576a2dd5a89e784071f0e158c433bbc"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 424.76,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 68,
+      "risk": "Low",
+      "stopLoss": 403.52,
+      "indicators": {
+        "ulcerIndex": 4.917979787481853,
+        "totalReturn": 16.833535826928493,
+        "martinRatio": 3.4221599913395853
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 424.76,
+      "simulatedEntryPrice": 426.8838,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "2745b7670c752fb02b6c9d844f57f9d695205d07d1d2182624d35e837ce2cbb9"
     },
     {
       "symbol": "AMC",
       "name": "AMC Entertainment Holdings, Inc.",
-      "price": 2.98,
+      "price": 3.05,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
-      "timeframe": "7d",
-      "algorithm": "Regime-Aware Reversion (V2)",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
       "score": 66,
-      "risk": "Medium",
-      "stopLoss": 2.83,
+      "risk": "Low",
+      "stopLoss": 2.9,
       "indicators": {
-        "rsi": 37.209302647942856,
-        "sma200": 2.1635500034689903,
-        "regime": "Bullish"
+        "ulcerIndex": 10.182678782345572,
+        "totalReturn": 29.237293880310023,
+        "martinRatio": 2.8709952960216896
       },
       "allAlgorithms": [
-        "Regime-Aware Reversion (V2)"
+        "Volatility-Adjusted Momentum (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 2.98,
-      "simulatedEntryPrice": 2.9949,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "73d3ebfa9e2424be8f45b8a5f8453b365469a4bd4dcb98f0a25ecad166d15a23"
+      "entryPrice": 3.05,
+      "simulatedEntryPrice": 3.0652,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "9ca5fce178cc01dc865ac940101ddff25fbbe08a8bfaa3a5536c0fc523bab2b8"
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 457.75,
+      "price": 490.43,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -299,20 +299,46 @@
       "algorithm": "Regime-Aware Reversion (V2)",
       "score": 65,
       "risk": "Medium",
-      "stopLoss": 434.86,
+      "stopLoss": 465.91,
       "indicators": {
-        "rsi": 37.70321850885143,
-        "sma200": 437.6791000366211,
+        "rsi": 37.74827604091375,
+        "sma200": 439.1306500244141,
         "regime": "Bullish"
       },
       "allAlgorithms": [
         "Regime-Aware Reversion (V2)"
       ],
       "slippageSimulated": true,
-      "entryPrice": 457.75,
-      "simulatedEntryPrice": 460.0387,
-      "pickedAt": "2026-12-02T21:15:00.231Z",
-      "pickHash": "079b8821daef122d60aaf522e2fdec253252870856444d503f1008ed10a5e8de"
+      "entryPrice": 490.43,
+      "simulatedEntryPrice": 492.8821,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "326b489a71d9972a7c8fda5247f535655abee46bd6b3bf0e9e4973890a6e0c9c"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "price": 346.85,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "1m",
+      "algorithm": "Volatility-Adjusted Momentum (V2)",
+      "score": 64,
+      "risk": "Low",
+      "stopLoss": 329.51,
+      "indicators": {
+        "ulcerIndex": 1.5413848700959696,
+        "totalReturn": 6.209998536591663,
+        "martinRatio": 4.026231491887798
+      },
+      "allAlgorithms": [
+        "Volatility-Adjusted Momentum (V2)"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 346.85,
+      "simulatedEntryPrice": 348.5842,
+      "pickedAt": "2026-12-03T21:12:28.917Z",
+      "pickHash": "f5e2f81ab05ea9c461e214a9c71b7fe93508deab60858867896b3a9af84c04f4"
     }
   ]
 }
